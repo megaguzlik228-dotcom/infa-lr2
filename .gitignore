@@ -1,0 +1,6 @@
+.venv/
+.idea/
+__pycache__/
+/*.pdf
+/Lab2_Media/data/output/*
+!/Lab2_Media/data/output/.gitkeep
